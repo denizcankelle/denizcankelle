@@ -13,3 +13,5 @@ Hata görürsen ya da eklenmesini istediğin bir tablo varsa ilgili depoda kayı
 *In English: I maintain a free guide to the database tables of 18 ERP systems. [Search the tables](https://denizcankelle.github.io/erp.tablo.rehberi/en/)*
 
 [LinkedIn](https://www.linkedin.com/in/denizcankelle)
+
+![Profil görüntülenme sayısı](https://komarev.com/ghpvc/?username=denizcankelle&label=Profil+g%C3%B6r%C3%BCnt%C3%BClenme&color=blue&style=flat)
