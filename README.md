@@ -1,9 +1,9 @@
 ## ERP Tablo Rehberi
 
-18 ERP programının veritabanı tablolarını Türkçe ve İngilizce açıklayan ücretsiz bir kaynak hazırlıyorum: 13.600'den fazla tablo, hazır SQL sorguları ve programlar arası karşılaştırma.
+18 ERP programının veritabanı tablolarını Türkçe ve İngilizce açıklayan ücretsiz bir kaynak hazırlıyorum: 14.000'den fazla tablo, hazır SQL sorguları ve programlar arası karşılaştırma.
 
 - [Bütün programlarda ara](https://denizcankelle.github.io/erp.tablo.rehberi/)
-- [Nasıl yapılır? 210 soru ve hazır SQL](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/)
+- [Nasıl yapılır? 240 soru ve hazır SQL](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/)
 - [En çok kullanılan kodlar](https://denizcankelle.github.io/erp.tablo.rehberi/kod/)
 
 **Programlar:** Logo Tiger, Logo GO, Netsis, Mikro, Nebim, Wolvox, ETA, SAP S/4HANA, SAP R/3, SAP Business One, Business Central, Dynamics 365 F&O, Odoo, ERPNext, Oracle EBS, Dolibarr, iDempiere, OFBiz
